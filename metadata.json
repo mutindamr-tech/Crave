@@ -1,0 +1,8 @@
+{
+  "name": "Crave - Millennial/Gen Z Food Finder",
+  "description": "A simplified, aesthetic search engine for restaurants, eateries, and catering services powered by Gemini Grounding.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
